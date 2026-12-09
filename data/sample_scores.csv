@@ -1,0 +1,47 @@
+surface,filename,laplacian,tenengrad,fft_ratio,median_brightness,dark_clipped,bright_clipped,marker_found,area_ratio,min_margin_ratio
+ahsap,WhatsApp Image 2026-12-08 at 10.17.21 (1).jpeg,1281.65,14261.42,0.1717,129.0,0.0,0.0,False,0.0,0.0
+ahsap,WhatsApp Image 2026-12-08 at 10.17.21 (2).jpeg,215.79,4899.27,0.0514,109.0,0.0,0.0,True,0.0441,0.275
+ahsap,WhatsApp Image 2026-12-08 at 10.17.21.jpeg,1538.33,14547.46,0.2194,133.0,0.0,0.0,False,0.0,0.0
+ahsap,WhatsApp Image 2026-12-08 at 10.17.22.jpeg,464.78,8919.63,0.0985,122.0,0.0,0.001,True,0.0394,0.319
+ahsap,WhatsApp Image 2026-12-08 at 10.17.23 (3).jpeg,1921.92,18052.17,0.2007,192.0,0.0,0.007,True,0.03,0.354
+ahsap,WhatsApp Image 2026-12-08 at 10.17.23 (4).jpeg,18.36,249.03,0.0803,6.0,0.315,0.0,True,0.0317,0.323
+ahsap,WhatsApp Image 2026-12-08 at 10.17.23 (5).jpeg,1587.81,14545.93,0.1802,117.0,0.0,0.0,True,0.0315,0.33
+ahsap,WhatsApp Image 2026-12-08 at 10.17.23.jpeg,521.75,10418.85,0.1138,119.0,0.0,0.001,True,0.0496,0.272
+ahsap,WhatsApp Image 2026-12-08 at 10.52.45 (2).jpeg,1654.01,13344.99,0.2051,131.0,0.0,0.0,True,0.0293,0.288
+ahsap,WhatsApp Image 2026-12-08 at 10.52.45.jpeg,7.43,1005.38,0.0017,109.0,0.0,0.0,True,0.2804,0.124
+baskili,WhatsApp Image 2026-12-09 at 11.18.13 (1).jpeg,118.71,4226.15,0.0689,254.0,0.0,0.912,True,0.0377,0.257
+baskili,WhatsApp Image 2026-12-09 at 11.18.13 (2).jpeg,225.31,4206.04,0.1147,164.0,0.0,0.0,True,0.0412,0.253
+baskili,WhatsApp Image 2026-12-09 at 11.18.14 (1).jpeg,235.02,4451.7,0.1608,161.0,0.0,0.0,False,0.0,0.0
+baskili,WhatsApp Image 2026-12-09 at 11.18.14 (2).jpeg,207.93,4197.46,0.1171,165.0,0.0,0.0,True,0.039,0.138
+baskili,WhatsApp Image 2026-12-09 at 11.18.14 (3).jpeg,383.71,9740.22,0.1097,249.0,0.0,0.427,True,0.0388,0.149
+baskili,WhatsApp Image 2026-12-09 at 11.18.14 (4).jpeg,224.67,4092.95,0.1279,162.0,0.0,0.0,False,0.0,0.0
+baskili,WhatsApp Image 2026-12-09 at 11.18.14 (5).jpeg,0.69,10.59,0.1189,5.0,0.175,0.0,False,0.0,0.0
+baskili,WhatsApp Image 2026-12-09 at 11.18.14.jpeg,219.77,4214.06,0.1425,162.0,0.0,0.0,False,0.0,0.0
+baskili,WhatsApp Image 2026-12-09 at 11.18.15 (1).jpeg,1.77,309.48,0.0002,196.0,0.0,0.0,True,0.4745,0.006
+baskili,WhatsApp Image 2026-12-09 at 11.18.15 (2).jpeg,77.51,3092.35,0.0699,169.0,0.0,0.0,True,0.0436,0.124
+baskili,WhatsApp Image 2026-12-09 at 11.18.15 (3).jpeg,241.86,4824.4,0.1111,169.0,0.0,0.0,True,0.0423,0.119
+baskili,WhatsApp Image 2026-12-09 at 11.18.15.jpeg,1.54,26.39,0.1438,8.0,0.084,0.0,False,0.0,0.0
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (1).jpeg,10.79,287.38,0.0228,141.0,0.0,0.0,True,0.0107,0.391
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (10).jpeg,12.95,382.89,0.0258,151.0,0.0,0.0,True,0.0143,0.416
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (2).jpeg,9.65,309.26,0.022,148.0,0.0,0.0,True,0.0133,0.23
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (3).jpeg,11.71,455.62,0.0214,153.0,0.0,0.0,False,0.0,0.0
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (4).jpeg,15.42,507.74,0.0252,151.0,0.0,0.0,True,0.0258,0.023
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (5).jpeg,5.63,157.28,0.0156,148.0,0.0,0.0,False,0.0,0.0
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (6).jpeg,4.74,611.05,0.0034,165.0,0.0,0.0,True,0.1766,0.191
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (7).jpeg,15.96,614.97,0.0203,198.0,0.0,0.0,True,0.0121,0.41
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (8).jpeg,0.06,0.78,0.0433,3.0,1.0,0.0,False,0.0,0.0
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16 (9).jpeg,1.0,63.61,0.0059,142.0,0.0,0.0,False,0.0,0.0
+duz_yuzey,WhatsApp Image 2026-12-09 at 10.18.16.jpeg,24.57,318.48,0.0525,146.0,0.0,0.0,True,0.012,0.406
+kumas,WhatsApp Image 2026-12-09 at 10.18.15 (1).jpeg,27.36,1022.07,0.0087,70.0,0.0,0.003,False,0.0,0.0
+kumas,WhatsApp Image 2026-12-09 at 10.18.15 (2).jpeg,807.51,7123.47,0.1067,80.0,0.0,0.0,True,0.0417,0.303
+kumas,WhatsApp Image 2026-12-09 at 10.18.15 (3).jpeg,2738.37,19593.26,0.2372,96.0,0.0,0.0,True,0.0406,0.328
+kumas,WhatsApp Image 2026-12-09 at 10.18.15.jpeg,7.93,527.85,0.0032,76.0,0.0,0.0,True,0.0466,0.275
+kumas,WhatsApp Image 2026-12-09 at 11.18.13.jpeg,1055.36,13121.29,0.1466,119.0,0.0,0.048,True,0.0488,0.301
+kumas,WhatsApp Image 2026-12-09 at 11.18.15 (4).jpeg,704.5,6353.23,0.0903,85.0,0.0,0.0,True,0.0312,0.324
+kumas,WhatsApp Image 2026-12-09 at 11.18.15 (5).jpeg,1306.41,10862.9,0.134,70.0,0.0,0.0,False,0.0,0.0
+kumas,WhatsApp Image 2026-12-09 at 11.18.15 (6).jpeg,18.61,333.11,0.0029,83.0,0.0,0.006,False,0.0,0.0
+kumas,WhatsApp Image 2026-12-09 at 11.18.15 (7).jpeg,1411.92,17581.71,0.191,121.0,0.0,0.053,True,0.0547,0.278
+kumas,WhatsApp Image 2026-12-09 at 11.18.15 (8).jpeg,1593.56,14919.99,0.1723,68.0,0.0,0.001,False,0.0,0.0
+kumas,WhatsApp Image 2026-12-09 at 11.18.15 (9).jpeg,1305.21,13011.67,0.1172,70.0,0.0,0.002,False,0.0,0.0
+kumas,WhatsApp Image 2026-12-09 at 11.18.16 (2).jpeg,6.43,985.44,0.0012,70.0,0.0,0.0,True,0.2832,0.054
+kumas,WhatsApp Image 2026-12-09 at 11.18.16.jpeg,0.23,6.07,0.0178,0.0,0.941,0.0,False,0.0,0.0
