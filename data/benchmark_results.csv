@@ -1,0 +1,9 @@
+mode,workers,mean_seconds,min_seconds,max_seconds,speedup
+opencv_default,1,31.746,29.17,34.727,1.0
+opencv_default,2,17.491,16.907,18.476,1.82
+opencv_default,4,12.122,11.894,12.506,2.62
+opencv_default,8,10.674,10.57,10.77,2.97
+opencv_threads_1,1,33.125,32.957,33.273,1.0
+opencv_threads_1,2,18.423,18.329,18.482,1.8
+opencv_threads_1,4,12.934,12.409,13.919,2.56
+opencv_threads_1,8,12.156,12.075,12.288,2.72
