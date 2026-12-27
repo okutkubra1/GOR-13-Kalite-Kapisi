@@ -1,0 +1,115 @@
+{
+  "counts": {
+    "total": 318,
+    "sinirda": 23,
+    "clean": 295,
+    "train": 196,
+    "val": 99
+  },
+  "surface_refs_from_train": {
+    "ahsap": {
+      "lap_median": 198.01,
+      "fft_median": 0.0705,
+      "med_brightness": 133.0
+    },
+    "baskili": {
+      "lap_median": 245.52,
+      "fft_median": 0.07286,
+      "med_brightness": 163.0
+    },
+    "duz_yuzey": {
+      "lap_median": 44.42,
+      "fft_median": 0.025,
+      "med_brightness": 152.0
+    },
+    "kumas": {
+      "lap_median": 297.34,
+      "fft_median": 0.04891,
+      "med_brightness": 68.5
+    }
+  },
+  "roc": {
+    "all_blur_auc": {
+      "laplacian": 0.9258,
+      "laplacian_denoise": 0.8973,
+      "tenengrad": 0.8337,
+      "fft_ratio": 0.9347,
+      "combo_surface_norm": 0.9454
+    },
+    "surface_blur_auc": {
+      "ahsap": {
+        "laplacian": 0.9385,
+        "laplacian_denoise": 0.9179,
+        "tenengrad": 0.8949,
+        "fft_ratio": 0.959
+      },
+      "baskili": {
+        "laplacian": 0.9708,
+        "laplacian_denoise": 0.9625,
+        "tenengrad": 0.9125,
+        "fft_ratio": 0.95
+      },
+      "duz_yuzey": {
+        "laplacian": 0.9222,
+        "laplacian_denoise": 0.897,
+        "tenengrad": 0.7437,
+        "fft_ratio": 0.9748
+      },
+      "kumas": {
+        "laplacian": 0.9192,
+        "laplacian_denoise": 0.9173,
+        "tenengrad": 0.8703,
+        "fft_ratio": 0.906
+      }
+    },
+    "dimension_auc": {
+      "blur_combo_norm": 0.9454,
+      "exposure_surface_norm": 0.9344,
+      "framing_aruco": 0.9742
+    }
+  },
+  "calibration_and_validation": {
+    "thresholds_from_train": {
+      "min_combo_blur_norm": 0.4635,
+      "train_blur_auc": 0.9724,
+      "train_blur_tpr": 0.9512,
+      "train_blur_fpr": 0.1304,
+      "max_exposure_bad_score": 0.3865,
+      "train_exp_auc": 0.9524,
+      "max_dark_clipped": 0.05,
+      "max_bright_clipped": 0.05,
+      "min_area_ratio": 0.006,
+      "max_area_ratio": 0.16,
+      "min_margin_ratio": 0.025
+    },
+    "validation_1_3": {
+      "n_val": 99,
+      "confusion_matrix": {
+        "TN_good_accept": 22,
+        "FP_good_reject": 14,
+        "FN_bad_accept": 8,
+        "TP_bad_reject": 55
+      },
+      "bad_recall_pct": 87.3,
+      "good_false_reject_pct": 38.89,
+      "by_label": {
+        "pozlama": {
+          "total": 26,
+          "rejected": 22
+        },
+        "kadraj": {
+          "total": 17,
+          "rejected": 16
+        },
+        "iyi": {
+          "total": 36,
+          "rejected": 14
+        },
+        "bulanik": {
+          "total": 20,
+          "rejected": 17
+        }
+      }
+    }
+  }
+}
